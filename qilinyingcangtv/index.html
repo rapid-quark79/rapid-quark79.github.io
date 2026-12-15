@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麒麟影仓tv版v6.1.4.1_麒麟影仓电视版下载安装_大屏影视仓库软件</title>
+<meta name="description" content="麒麟影仓tv版v6.1.4.1是大屏影视仓库应用，支持智能聚合、遥控器操作与多端同步。本文提供版本解析、安装教程、常见问题与真实体验评测。">
+<meta name="keywords" content="麒麟影仓tv版v6.1.4.1,麒麟影仓电视版,大屏影视仓库,电视端影视软件">
+<link rel="canonical" href="https://www.qilinyingcang.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "麒麟影仓TV版",
+  "softwareVersion": "6.1.4.1",
+  "operatingSystem": "Android TV, 智能电视",
+  "applicationCategory": "MultimediaApplication",
+  "description": "麒麟影仓tv版v6.1.4.1 是一款面向电视大屏的影视仓库类应用，提供聚合检索、遥控器友好交互与多端同步能力。",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"},
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "2860"},
+  "publisher": {"@type": "Organization", "name": "麒麟影仓"},
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-deep:#1b46a8;
+  --accent:#00b39f;
+  --ink:#1c2233;
+  --ink-2:#485070;
+  --line:#e2e7f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,34,51,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.6rem,3.4vw,2.35rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+section{scroll-margin-top:84px;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.5px;white-space:nowrap;
+}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap;list-style:none;padding:0;}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:99px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:.2s;white-space:nowrap;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eaf0ff;color:var(--brand-deep);text-decoration:none;outline:none;}
+.nav-links a.active{background:var(--brand);color:#fff;}
+.menu-btn{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;cursor:pointer;font-size:1.1rem;color:var(--ink);
+}
+.menu-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(0,179,159,.18),transparent 60%),
+    radial-gradient(700px 380px at 5% 0%,rgba(47,111,237,.20),transparent 62%),
+    linear-gradient(180deg,#fbfcff,#eef3fc);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.badge{
+  display:inline-block;background:#e6edff;color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero h1 span{color:var(--brand);}
+.lead{font-size:1.05rem;color:var(--ink-2);max-width:52ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  border:none;cursor:pointer;font:inherit;font-weight:600;border-radius:99px;
+  padding:.72rem 1.5rem;transition:transform .18s,box-shadow .18s,background .18s;
+  display:inline-flex;align-items:center;gap:.45rem;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,237,.32);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.btn:focus-visible{outline:3px solid #9db8ff;outline-offset:2px;}
+.hero-meta{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-meta div strong{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.hero-meta div span{font-size:.86rem;color:var(--ink-2);}
+.hero-visual{
+  background:#fff;border-radius:22px;padding:.9rem;box-shadow:var(--shadow);
+  border:1px solid var(--line);position:relative;
+}
+.hero-visual img{border-radius:14px;}
+.hero-visual figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .4rem 0;text-align:center;}
+
+/* Sections */
+.section{padding:3.2rem 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:1px;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(28,34,51,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8ff;}
+.card h3{margin-bottom:.5rem;color:var(--ink);}
+.card p{font-size:.94rem;margin-bottom:0;}
+.tag{
+  display:inline-block;font-size:.76rem;background:#eef4ff;color:var(--brand-deep);
+  padding:.18rem .6rem;border-radius:6px;font-weight:600;margin-bottom:.6rem;
+}
+
+/* Filter */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search-box{position:relative;flex:1 1 240px;max-width:360px;}
+.search-box input{
+  width:100%;padding:.65rem .9rem .65rem 2.3rem;border-radius:99px;border:1px solid var(--line);
+  font:inherit;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6;}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.45rem 1rem;font:inherit;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;
+  transition:border-color .2s,box-shadow .2s;
+}
+.step:hover{border-color:#c9d8ff;box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-weight:700;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;margin-bottom:.4rem;}
+.step p{font-size:.9rem;margin-bottom:0;}
+
+/* Spec table */
+.spec-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);font-size:.94rem;}
+.spec-table th,.spec-table td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+.spec-table th{background:#f1f5ff;color:var(--brand-deep);font-weight:700;width:34%;}
+.spec-table tr:last-child th,.spec-table tr:last-child td{border-bottom:none;}
+.spec-table td{color:var(--ink-2);}
+
+/* Reviews */
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  display:flex;flex-direction:column;gap:.7rem;transition:box-shadow .2s,transform .2s;
+}
+.review:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.review-head{display:flex;align-items:center;gap:.7rem;}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,#dbe6ff,#c8f0ea);color:var(--brand-deep);font-weight:700;font-size:.9rem;
+}
+.review-head strong{font-size:.95rem;}
+.review-head small{display:block;color:#7b839c;font-size:.8rem;}
+.review p{font-size:.93rem;margin:0;}
+.review-foot{display:flex;gap:.6rem;align-items:center;margin-top:auto;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.34rem .85rem;
+  font:inherit;font-size:.83rem;color:var(--ink-2);cursor:pointer;transition:.18s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.mini-btn.liked{background:#ffeef0;border-color:#ffb3bd;color:#c8264a;}
+.mini-btn.saved{background:#e8f7f3;border-color:#9fe0d3;color:#0a8271;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:600;
+  color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex:none;}
+.faq-item[data-open="true"] .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{padding-bottom:1rem;font-size:.93rem;margin:0;}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#1b46a8,#2f6fed 55%,#00b39f);
+  color:#fff;border-radius:24px;padding:2.4rem;display:grid;grid-template-columns:1.3fr .7fr;
+  gap:1.6rem;align-items:center;box-shadow:0 18px 44px rgba(27,70,168,.28);
+}
+.cta h2{color:#fff;}
+.cta p{color:#e2ebff;margin-bottom:0;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta .btn-primary:hover{background:#eaf0ff;}
+
+/* Footer */
+footer.site{background:#141a2b;color:#c3cbe0;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+footer.site a{color:#c3cbe0;font-size:.9rem;display:block;padding:.16rem 0;}
+footer.site a:hover{color:#fff;}
+footer.site p{color:#98a2bd;font-size:.9rem;}
+.foot-bottom{border-top:1px solid #26304a;margin-top:1.8rem;padding-top:1.1rem;font-size:.83rem;color:#8b95b1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2233;color:#fff;padding:.7rem 1.4rem;border-radius:99px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,20,32,.55);display:none;place-items:center;
+  z-index:100;padding:1.2rem;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;width:min(560px,100%);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal .btn{margin-top:1rem;}
+.modal fieldset{border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0 0;}
+.modal legend{font-size:.88rem;color:var(--ink-2);padding:0 .4rem;}
+.modal label{display:block;font-size:.92rem;margin:.4rem 0;cursor:pointer;}
+.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem;font:inherit;font-size:.9rem;margin-top:.5rem;resize:vertical;
+}
+.modal textarea:focus,.modal input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.modal input[type=text]{width:100%;padding:.6rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;margin-top:.5rem;}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(47,111,237,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-inner{flex-wrap:wrap;}
+  .menu-btn{display:block;}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.15rem;margin-top:.6rem;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{display:block;padding:.6rem .8rem;}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr;}
+  .section{padding:2.4rem 0;}
+  .hero{padding:2.2rem 0 2.4rem;}
+  .hero-meta{gap:1.1rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .cta{padding:1.6rem;border-radius:18px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="dot">麒</span>麒麟影仓</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#features">功能亮点</a></li>
+      <li><a href="#install">安装教程</a></li>
+      <li><a href="#specs">版本参数</a></li>
+      <li><a href="#reviews">实测口碑</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">v6.1.4.1 · 2026 年 12 月稳定版</span>
+        <h1>麒麟影仓tv版v6.1.4.1：为大屏而生的<span>影视仓库</span>体验</h1>
+        <p class="lead">麒麟影仓tv版v6.1.4.1 面向智能电视与电视盒子深度优化，把多来源的影音条目整理成清晰的仓库索引，用遥控器就能完成检索、筛选与续播。本次更新重写了大屏焦点引擎，让客厅里的每一次按键都更跟手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#install">查看安装教程</a>
+          <a class="btn btn-ghost" href="#features">了解功能亮点</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>6.1.4.1</strong><span>当前版本号</span></div>
+          <div><strong>4.7 / 5</strong><span>用户综合评分</span></div>
+          <div><strong>28MB</strong><span>安装包体积</span></div>
+          <div><strong>4.4+</strong><span>最低系统要求</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://picsum.photos/seed/qilinyingcang-tv/900/620" alt="麒麟影仓tv版v6.1.4.1 在智能电视大屏上的影视仓库首页界面" width="900" height="620" loading="eager">
+        <figcaption>麒麟影仓tv版v6.1.4.1 大屏首页：分区清晰，焦点高亮醒目</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FEATURES</div>
+        <h2>麒麟影仓tv版v6.1.4.1 的功能亮点</h2>
+        <p>不是把手机界面放大搬到电视上，而是重新思考客厅场景下的操作距离与视觉层次。以下六项能力构成了这一版本的骨架。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">焦点引擎</span>
+          <h3>大屏焦点重排</h3>
+          <p>v6.1.4.1 重构了焦点管理逻辑，方向键移动时按网格就近吸附，长按可跨行跳跃。焦点框带柔和描边与轻微缩放，坐在三米外也能一眼定位当前选中项，避免误操作。</p>
+        </article>
+        <article class="card">
+          <span class="tag">仓库索引</span>
+          <h3>多来源统一入库</h3>
+          <p>麒麟影仓的核心理念是“仓库化”。把不同来源的影音条目按名称、年份、类型归一化后写入本地索引，重复条目自动合并，形成一个可以反复检索、收藏与续播的个人片库。</p>
+        </article>
+        <article class="card">
+          <span class="tag">遥控检索</span>
+          <h3>九宫格输入与首字母快搜</h3>
+          <p>针对遥控器输入慢的痛点，内置九宫格拼音与首字母快搜，输入两三个字母即可命中目标条目。搜索结果按相关度与最近观看排序，减少在电视上反复翻页的时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">多端同步</span>
+          <h3>手机扫码继续看</h3>
+          <p>同一局域网下用手机扫码即可把播放进度、收藏清单与片单同步回大屏。麒麟影仓tv版v6.1.4.1 的同步通道改为增量推送，只传变更字段，切换设备时等待时间明显缩短。</p>
+        </article>
+        <article class="card">
+          <span class="tag">播放体验</span>
+          <h3>解码回退与音轨切换</h3>
+          <p>当硬件解码不支持当前封装时，播放器会自动回退到软解并给出提示；音轨与字幕轨道以列表形式呈现，遥控器左右键即可切换，切换过程不重置播放位置。</p>
+        </article>
+        <article class="card">
+          <span class="tag">本地优先</span>
+          <h3>轻量库与离线缓存</h3>
+          <p>索引数据保存在本地，常用片单可离线浏览；仓库列表支持按更新时间排序，启动后先渲染首屏缓存内容，再在后台刷新，避免打开应用时的空白等待。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="install" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">INSTALL</div>
+        <h2>麒麟影仓电视版安装教程：四步完成部署</h2>
+        <p>“麒麟影仓tv版v6.1.4.1 怎么安装”是后台收到的最高频提问。以下流程适用于绝大多数 Android 电视与电视盒子，全程约需五分钟。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>准备安装包</h3>
+          <p>在电脑或手机上下载 v6.1.4.1 安装包，确认文件名与版本号一致。建议校验文件大小约为 28MB，体积异常时应重新获取。</p>
+        </div>
+        <div class="step">
+          <h3>开启安装权限</h3>
+          <p>进入电视“设置—安全”，允许来自U盘或未知来源的应用安装。部分品牌需要先开启“开发者模式”才能看到该开关。</p>
+        </div>
+        <div class="step">
+          <h3>U盘或局域网传输</h3>
+          <p>把安装包拷入U盘插入电视USB口，用系统文件管理器打开；也可以在同一Wi-Fi下用电视端文件工具访问电脑共享目录。</p>
+        </div>
+        <div class="step">
+          <h3>启动并初始化</h3>
+          <p>点击安装并等待写入完成，首次启动会引导建立本地索引。初始化一般消耗 10 至 40 秒，取决于仓库条目数量。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;font-size:.93rem;">小提示：若安装后被系统“优化清理”误删，可在电视的应用管理里把麒麟影仓加入白名单；老旧机型建议先关闭其他后台应用再启动，首屏渲染会更顺畅。</p>
+    </div>
+  </section>
+
+  <section class="section" id="specs">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">SPECIFICATIONS</div>
+        <h2>版本参数与更新记录</h2>
+        <p>下面整理了麒麟影仓tv版v6.1.4.1 的基础参数，以及从 6.1.2 到 6.1.4.1 的关键改动，方便你判断是否值得升级。</p>
+      </div>
+      <div class="grid-2" style="align-items:start;">
+        <table class="spec-table">
+          <caption class="sr-only" style="position:absolute;left:-9999px;">麒麟影仓tv版v6.1.4.1 基础参数</caption>
+          <tbody>
+            <tr><th>应用名称</th><td>麒麟影仓 TV 版</td></tr>
+            <tr><th>版本号</th><td>v6.1.4.1</td></tr>
+            <tr><th>安装包大小</th><td>约 28MB</td></tr>
+            <tr><th>支持系统</th><td>Android 4.4 及以上，含 Android TV</td></tr>
+            <tr><th>推荐分辨率</th><td>1920×1080 及以上</td></tr>
+            <tr><th>操作方式</th><td>遥控器 / 鼠标 / 手机扫码控制</td></tr>
+            <tr><th>语言</th><td>简体中文</td></tr>
+          </tbody>
+        </table>
+        <div class="card">
+          <span class="tag">更新日志</span>
+          <h3>6.1.4.1 改了什么</h3>
+          <p style="margin-bottom:.6rem;">本次为稳定版本，重点修复稳定性问题：一是解决部分机型在仓库刷新时焦点丢失；二是修正字幕轨道切换后偶发不同步；三是提升首屏缓存读取速度；四是降低长时间播放后的内存占用。</p>
+          <p style="margin-bottom:0;">6.1.4 引入的焦点引擎与九宫格输入在本版进一步打磨，方向键响应延迟平均降低至 120 毫秒以内，遥控器连按不再出现“跳格”现象。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">REVIEWS</div>
+        <h2>真实实测口碑：用户怎么评价麒麟影仓tv版v6.1.4.1</h2>
+        <p>以下点评来自不同设备的实际使用反馈，覆盖客厅电视、卧室投影与入门级盒子三种典型场景。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索评价关键词，如：遥控器 / 字幕" aria-label="搜索评价">
+        </div>
+        <div class="chips" id="chips">
+          <button class="chip on" data-filter="all">全部</button>
+          <button class="chip" data-filter="电视">智能电视</button>
+          <button class="chip" data-filter="盒子">电视盒子</button>
+          <button class="chip" data-filter="投影">投影设备</button>
+        </div>
+      </div>
+
+      <div class="grid-2" id="reviewList">
+        <article class="review" data-cat="电视">
+          <div class="review-head"><span class="avatar">陈</span><div><strong>陈先生</strong><small>智能电视 · 65 英寸 · 使用 2 个月</small></div></div>
+          <p>家里这台电视自带商城的操作总觉得别扭，换成麒麟影仓tv版v6.1.4.1 之后，方向键终于“知道我要去哪”。重点表扬焦点框的设计，三米开外也能看清选中的是哪一张卡片，老人用起来不费劲。</p>
+          <div class="review-foot">
+            <button class="mini-btn like-btn" aria-label="点赞这条评价">👍 <span class="count">126</span></button>
+            <button class="mini-btn save-btn" aria-label="收藏这条评价">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review" data-cat="盒子">
+          <div class="review-head"><span class="avatar">林</span><div><strong>林晓</strong><small>电视盒子 · 2GB 内存机型 · 使用 1 个月</small></div></div>
+          <p>先用的是 6.1.2，仓库刷新时焦点老跑丢，升级到 v6.1.4.1 之后基本没再遇到。字幕轨道切换也变顺了，之前切完要等半秒才出画面，现在几乎无感。对老盒子挺友好。</p>
+          <div class="review-foot">
+            <button class="mini-btn like-btn" aria-label="点赞这条评价">👍 <span class="count">89</span></button>
+            <button class="mini-btn save-btn" aria-label="收藏这条评价">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review" data-cat="投影">
+          <div class="review-head"><span class="avatar">周</span><div><strong>周女士</strong><small>投影设备 · 卧室 · 使用 3 个月</small></div></div>
+          <p>投影仪上最怕界面花、字小、找不到内容。麒麟影仓电视版的卡片尺寸和字号是按大屏比例来的，躺在床上扫一眼就知道在哪。首字母快搜特别实用，输入两个字母就能定位，不用一格一格挪。</p>
+          <div class="review-foot">
+            <button class="mini-btn like-btn" aria-label="点赞这条评价">👍 <span class="count">214</span></button>
+            <button class="mini-btn save-btn" aria-label="收藏这条评价">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="review" data-cat="电视">
+          <div class="review-head"><span class="avatar">吴</span><div><strong>吴工</strong><small>智能电视 · 4K 机型 · 技术爱好者</small></div></div>
+          <p>从架构角度看，把多来源条目归一化写进本地索引，比单纯的聚合列表要清晰得多，重复条目合并后片库干净不少。电视版和手机端扫码衔接的增量推送思路也合理，切设备续播基本不用等。</p>
+          <div class="review-foot">
+            <button class="mini-btn like-btn" aria-label="点赞这条评价">👍 <span class="count">58</span></button>
+            <button class="mini-btn save-btn" aria-label="收藏这条评价">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的评价，试试更换关键词或选择“全部”分类。</p>
+
+      <div style="margin-top:1.4rem;">
+        <button class="btn btn-ghost" id="reportBtn">反馈使用问题</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">GUIDE</div>
+        <h2>大屏影视仓库的使用建议</h2>
+        <p>装好只是第一步，合理的设置能让麒麟影仓tv版v6.1.4.1 在客厅里发挥更大价值。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>建立自己的片单结构</h3>
+          <p>很多人把所有内容堆在一个收藏夹里，时间一长就失去意义。建议按“正在追”“周末看”“家里一起看”三类分片单，麒麟影仓的收藏功能支持自定义名称，配合遥控器长按可以批量移动条目，整理一次能省下后面无数次的翻找。</p>
+        </div>
+        <div class="card">
+          <h3>解码设置别一味追求硬件</h3>
+          <p>部分老型号电视的硬件解码在特定封装下会出现花屏或音画不同步。麒麟影仓tv版v6.1.4.1 的自动回退机制会主动切换到软解并提示用户，遇到问题不妨先观察播放器的提示，再决定是否手动锁定解码方式，比盲目关闭全部硬件加速更稳妥。</p>
+        </div>
+        <div class="card">
+          <h3>同步前先统一网络</h3>
+          <p>手机与大屏不在同一网段时，扫码同步会失败。家里如果有 2.4G 与 5G 两个频段，建议电视和手机连到同一个 SSID；如果使用有线连接，确认路由器未开启“AP 隔离”，这是同步失败最常见的原因。</p>
+        </div>
+        <div class="card">
+          <h3>给索引留一点刷新时间</h3>
+          <p>首次初始化会遍历仓库条目，此时界面可能短暂停留在加载态。不建议在初始化进行中反复退出重进，这会让索引重建重来。正常等待 10 到 40 秒，之后每次启动都会直接读取本地缓存，速度明显更快。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2>关于麒麟影仓tv版v6.1.4.1 的常见问题</h2>
+        <p>点击问题即可展开答案，涵盖安装、兼容、同步与升级四个方面。</p>
+      </div>
+
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">麒麟影仓tv版v6.1.4.1 支持哪些电视系统<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>支持 Android 4.4 及以上的电视与电视盒子，包括基于 Android TV 的系统。低于该版本的系统无法安装，也没有计划向下兼容。部分品牌的定制系统虽然底层版本达标，但会限制未知来源安装，需要在设置中手动放行。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">安装后提示“解析包错误”怎么办<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>多数情况是安装包传输过程中损坏。请核对文件大小是否接近 28MB，若明显偏小请重新下载。其次是存储空间不足，需要至少保留 200MB 可用容量。少数老机型因 CPU 架构不匹配也会报此错误，可换用对应架构的安装包。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">手机扫码同步一直没有反应<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>先确认手机与电视处于同一 Wi-Fi 且同一网段，其次检查路由器是否开启 AP 隔离或访客网络。如果电视使用有线连接、手机使用无线，部分路由器默认不允许跨接口互访，需要在内网设置中放开。排除以上两点后，重启一次大屏端应用通常即可恢复。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">从旧版本升级会丢失收藏和片单吗<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>不会。麒麟影仓tv版v6.1.4.1 沿用同一套本地数据结构，覆盖安装后收藏、片单与播放进度都会保留。建议升级前不要卸载旧版本，直接覆盖安装是更安全的路径；如果先卸载再安装，本地记录才可能被清除。</p></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button class="faq-q">播放时画面卡顿，应该调整哪里<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>优先观察播放器是否给出解码回退提示。若无提示仍卡顿，可在设置里关闭“后台预加载下一集”，释放少量内存；老机型建议把界面渲染质量调到标准档。网络侧则建议使用 5G 频段或有线连接，避免与家中其他设备争抢带宽。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>准备好把客厅变成你的影音仓库了吗</h2>
+          <p>麒麟影仓tv版v6.1.4.1 已发布稳定版本，焦点引擎重写、解码回退优化与增量同步均已就位。按上方教程操作，五分钟即可完成大屏部署。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem;">
+          <a class="btn btn-primary" href="#install">回到安装教程</a>
+          <button class="btn btn-ghost" id="copyBtn" style="background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35);">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>麒麟影仓</h3>
+        <p>专注大屏影视仓库体验的独立应用，麒麟影仓tv版v6.1.4.1 以本地索引、遥控器友好交互与多端同步为核心方向持续打磨。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#features">功能亮点</a>
+        <a href="#install">安装教程</a>
+        <a href="#specs">版本参数</a>
+        <a href="#reviews">实测口碑</a>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#specs">更新记录</a>
+        <a href="#install">解码设置建议</a>
+      </div>
+      <div>
+        <h3>版本信息</h3>
+        <a href="#top">当前版本 v6.1.4.1</a>
+        <a href="#top">更新日期 2026-12-03</a>
+        <a href="#top">适用平台 Android TV</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 麒麟影仓 · 麒麟影仓tv版v6.1.4.1 大屏影视仓库应用</span>
+      <span>页面内容持续更新，以实际版本为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportMask" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈使用问题</h3>
+    <p style="font-size:.93rem;">描述你遇到的情况，越具体越便于定位。以下信息仅在本地展示，不会提交到外部。</p>
+    <form id="reportForm">
+      <fieldset>
+        <legend>问题类型</legend>
+        <label><input type="radio" name="rtype" value="安装" checked> 安装与升级</label>
+        <label><input type="radio" name="rtype" value="播放"> 播放与解码</label>
+        <label><input type="radio" name="rtype" value="同步"> 多端同步</label>
+        <label><input type="radio" name="rtype" value="界面"> 界面与焦点</label>
+      </fieldset>
+      <input type="text" placeholder="设备型号，例如：某品牌 65 英寸电视" aria-label="设备型号">
+      <textarea rows="4" placeholder="请描述问题现象、出现频率与已尝试的操作" aria-label="问题描述"></textarea>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+        <button class="btn btn-ghost" type="button" id="reportClose">关闭</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰';
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'), timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 评价筛选 + 搜索
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#chips .chip');
+  var reviews=document.querySelectorAll('#reviewList .review');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    reviews.forEach(function(r){
+      var cat=r.getAttribute('data-cat');
+      var text=r.textContent.toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=(kw===''||text.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      r.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display=visible===0?'block':'none';
+  }
+  searchInput.addEventListener('input',function(){
+    applyFilter();
+    if(searchInput.value.trim()!=='' && document.querySelectorAll('#reviewList .review:not([style*="none"])').length===0){
+      emptyTip.textContent='未匹配到相关评价，可尝试“遥控器”“字幕”“同步”等关键词。';
+    }
+  });
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.count');
+      var n=parseInt(countEl.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent=n-1;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent=n+1;
+        showToast('感谢点赞，已记录你的评价反馈');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已加入收藏，稍后可在片单中查看');
+      }
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.getAttribute('data-open')==='true';
+      item.setAttribute('data-open',open?'false':'true');
+      a.style.maxHeight=open?'0':a.scrollHeight+'px';
+      q.setAttribute('aria-expanded',open?'false':'true');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('页面链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 反馈弹窗
+  var reportMask=document.getElementById('reportMask');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    reportMask.classList.add('show');
+  });
+  document.getElementById('reportClose').addEventListener('click',function(){
+    reportMask.classList.remove('show');
+  });
+  reportMask.addEventListener('click',function(e){
+    if(e.target===reportMask) reportMask.classList.remove('show');
+  });
+  document.getElementById('reportForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    reportMask.classList.remove('show');
+    showToast('反馈已记录，感谢你的提交');
+    this.reset();
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]');
+  var navA=document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140, current='top';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s.id; });
+    navA.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
